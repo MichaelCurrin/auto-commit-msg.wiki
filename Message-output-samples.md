@@ -1,4 +1,4 @@
-Sample output for what the tool will produce when it is finished and working. All of these cases should be covered in unit tests eventually.
+Sample output for what the tool will produce when it is finished and working. All of these cases should be covered in unit tests eventually. The order here is for incremental development such that the easy ones can be done first and the tool has some use before other cases are handled.
 
 
 See my Project board https://github.com/users/MichaelCurrin/projects/4
@@ -6,47 +6,19 @@ See my Project board https://github.com/users/MichaelCurrin/projects/4
 
 ## Single file
 
-```
-feat: Create foo.txt
-docs: Create README.md
-```
+Ignore the directory. Just use the verb and a filename.
 
-
-## Special
-
-Is this even needed? It's obvious when there are no more commits.
-
-```
-Initial commit
-```
-
-```
-Create empty file(s) FILE[,..FILE,...]
-```
-
-## One file
-
-All in same directory
 ```
 ACTION FILENAME
 ```
-```
-Create foo.txt
-Update foo.txt
-# Same dir
-Rename foo.txt to bar.txt
-Removed foo.txt
-```
-Leave out nature of changes e.g. style for now
 
-Use git status/staged description - added, modified, moved, rename, deleted. Keep those on first pass.
+- `Create foo.txt`
+- `Modify foo.txt`
+- `Delete.txt`
+- `Rename foo.txt`
+- `Move foo.txt to bar/foo.txt`
 
-In case of move:
-
-```
-Move foo/bar.txt to fizz/buzz/bar.txt
-```
-Don't check if also renaming.
+Note that "Initial commit" is not that useful by itself, but maybe combined with a create message. Also this is not frequent so can be left for later.
 
 
 ## One file multiple actions
@@ -55,14 +27,17 @@ Combinations are limited. You could do unlike combinations like delete and creat
 
 Common cases
 
-```
-Update and rename foo.txt
-Update and move fizz/buzz.txt to buzz.txt
-```
+- `Update and rename foo.txt`
+- `Update and move fizz/buzz.txt to buzz.txt`
+
 
 ## One file what changed
 
 Advanced form of update
+
+
+Eventually the content could be detected e.g. detect if only one character was added or whitespace was changed. Or created empty file. But the value is not that great, there aren't so many useful cases and the effort is high.
+
 
 Look at what changed
 ```
@@ -79,53 +54,33 @@ Change permissions on FILENAME # executable
 Change permissions and update FILENAME
 ```
 
+
 ## Few files 
 
 ### Same action
 
-See One file spec.
+See One file spec for other actions.
 
-```
-Update foo.txt and bar.txt
-Delete foo.txt and bar.txt
-```
+- `Update foo.txt and bar.txt`
+- `Delete foo.txt and bar.txt`
+- `Update foo.txt, bar.txt and baz.txt`
+- `Move foo.txt, bar.txt and baz.txt to buzz` - only if they move to the same place, otherwise just "move" and no dest.
 
-3 or more up to maybe 5
+When it gets to more than 3 it is too long.
 
-```
-Update foo.txt, bar.txt and baz.txt
-```
-
-Repeats
-
-If the filenames are repeated, then add parent directory for as many levels as needed (maybe excluding common base). This could get long but is description and works for 2 files.
-
-```
-Update /foo.txt and /docs/foo.txt
-```
-
-
-TBD on path - this can come later
- full path is too long, but it can be used as dir if common. The top level folder could be used. Or the folder of each file could be used. 
-
-```
-Update foo.txt and fizz/bar.txt
-Update fizz/foo.txt and fizz/bar.txt
-Update foo.txt and bar.txt in fizz
-```
+- `Update foo.txt and fizz/bar.txt`
+- `Update fizz/foo.txt and fizz/bar.txt`
+- `Update foo.txt and bar.txt in fizz`
 
 Mixed modified - mix add, remove lines and modified together
 
-```
-Update foo.txt, bar.txt, fizz/foo.txt
-```
+- `Update foo.txt, bar.txt, fizz/foo.txt`
+
 Collapse update and permission
 
 ### Different action
 
-```
-Create foo.txt and update bar.txt and buzz.txt
-```
+- `Create foo.txt and update bar.txt and buzz.txt`
 
 This can be long - leave out combining for now
 
@@ -138,28 +93,26 @@ Single common action.
 
 ```
 ACTION X files
-
-Create 5 files
-Create 5 files in DIR
-Create 5 files in DIR and DIR
-Rename 10 files
-Rename 10 files in DIR
 ```
+
+- `Create 5 files`
+- `Create 5 files in DIR`
+- `Create 5 files in DIR and DIR`
+- `Rename 10 files`
+- `Rename 10 files in DIR`
 
 ---
 
 Modified files or mixed updates (create/remove/rename)
 
 ```
-Update X files in DIR # highest common path as long as possible e.g. /foo/bar
+Update X files in DIR # highest common path as long as possible e.g. foo/bar
 Update X files in DIR and Y files in DIR
 ```
 
 ---
 
 Mixing multiple actions on one or multiple lines is hard - is it the same files in `Create X files and rename Y files` ? What is overlap in X and Y?
-
-Don't need to go to check if lines were only added to each file -- too much to check
 
 
 ## Semantic commits
