@@ -1,10 +1,7 @@
-Sample output for what the tool will produce when it is finished and working.
+Sample output for what the tool will produce when it is finished and working. All of these cases should be covered in unit tests eventually.
 
 
 See my Project board https://github.com/users/MichaelCurrin/projects/4
-
-
-Note that semantic commit messages are easy to add with a command-line choice but practical or IDE. They can be inferred in some cases. Included here for full context but not needed for the first pass. The bigger win is without the prefix for now.
 
 
 ## Single file
@@ -132,6 +129,7 @@ Create foo.txt and update bar.txt and buzz.txt
 
 This can be long - leave out combining for now
 
+
 ## Many files
 
 Note in DIR is add-on and not needed for first pass. but adds more meaning
@@ -147,6 +145,7 @@ Create 5 files in DIR and DIR
 Rename 10 files
 Rename 10 files in DIR
 ```
+
 ---
 
 Modified files or mixed updates (create/remove/rename)
@@ -163,5 +162,10 @@ Mixing multiple actions on one or multiple lines is hard - is it the same files 
 Don't need to go to check if lines were only added to each file -- too much to check
 
 
+## Semantic commits
 
+
+Note that **semantic** commit messages are easy to add with a command-line flag or variation of the command, but the IDE would need a new extension to handle this. 
+
+The semantic commit messages can be _inferred_ in some cases - using known doc or chore files, but not assuming a feature or fix. Included here for full context but not needed for the first pass. The bigger win is without the prefix for now.
 
