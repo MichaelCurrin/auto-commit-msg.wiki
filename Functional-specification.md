@@ -7,10 +7,11 @@ This tool should be optional i.e. if message is empty use this, or start as temp
 
 ## Style
 
-Style of commit messages should be "imperative and present tense".
+Style of commit messages should be "imperative and present tense" - create, modify, etc.
 
 > Writing in the present tense tells someone what applying the commit will do, rather than what you did.
 
+Contrast this with GitHub's online editor style which uses the past tense - created, modified, etc.
 
 ## Flexible
 
