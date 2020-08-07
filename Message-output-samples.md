@@ -4,9 +4,9 @@ Sample output for what the tool will produce when it is finished and working. Al
 See my Project board https://github.com/users/MichaelCurrin/projects/4
 
 
-## Single file
+## One file
 
-Ignore the directory. Just use the verb and a filename.
+Ignore the directory. Just use the verb and a filename. This is the priority for getting a working version of this project. If the change is more than one file, then use empty message.
 
 ```
 ACTION FILENAME
@@ -19,6 +19,13 @@ ACTION FILENAME
 - `Move foo.txt to bar/foo.txt`
 
 Note that "Initial commit" is not that useful by itself, but maybe combined with a create message. Also this is not frequent so can be left for later.
+
+### Semantic commits on one file
+
+Adding to the above, which is most of my commits, add a semantic commit around:
+
+- docs - README.md and docs dir. Later ignore Jekyll markdown files as content)
+- chore - configs and package files. Also YAML and JSON in general except when specifying exceptions for this rule as a project.
 
 
 ## One file multiple actions
@@ -84,7 +91,6 @@ Collapse update and permission
 
 This can be long - leave out combining for now
 
-
 ## Many files
 
 Note in DIR is add-on and not needed for first pass. but adds more meaning
@@ -115,8 +121,17 @@ Update X files in DIR and Y files in DIR
 Mixing multiple actions on one or multiple lines is hard - is it the same files in `Create X files and rename Y files` ? What is overlap in X and Y?
 
 
-## Semantic commits
+### Type or content
 
+Describe the files but don't use a count initially.
+
+- `Create .js files` or `file`
+- `Create scripts` (for .py, .js, etc. using known extensions)
+- `Create configs` (for known config files)
+- `Create package file` (this could cover Gemfile, package.json, etc. as a general label instead of naming it)
+
+
+## Semantic commits
 
 Note that **semantic** commit messages are easy to add with a command-line flag or variation of the command, but the IDE would need a new extension to handle this. 
 
