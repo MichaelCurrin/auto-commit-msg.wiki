@@ -25,7 +25,7 @@ Note that "Initial commit" is not that useful by itself, but maybe combined with
 Adding to the above, which is most of my commits, add a semantic commit around:
 
 - docs - README.md and docs dir. Later ignore Jekyll markdown files as content)
-- chore - configs and package files. Also YAML and JSON in general except when specifying exceptions for this rule as a project.
+- chore - configs and package files. Also YAML and JSON in general except when specifying exceptions for this rule as a project. Also rename and delete are chores.
 
 
 ## One file multiple actions
