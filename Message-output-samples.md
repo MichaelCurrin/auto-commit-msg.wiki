@@ -1,4 +1,4 @@
-Sample output for what the tool will produce when it is finished and working. All of these cases should be covered in unit tests eventually. The order here is for incremental development such that the easy ones can be done first and the tool has some use before other cases are handled.
+Sample output for what the tool will produce when it is finished and working. All of these cases should be covered in **unit tests** eventually. The order here is for incremental development such that the easy ones can be done first and the tool has some use before other cases are handled.
 
 
 See my Project board https://github.com/users/MichaelCurrin/projects/4
@@ -89,11 +89,11 @@ Collapse update and permission
 
 - `Create foo.txt and update bar.txt and buzz.txt`
 
-This can be long - leave out combining for now
+This can be long - leave out combining for now.
 
 ## Many files
 
-Note in DIR is add-on and not needed for first pass. but adds more meaning
+Note DIR is add-on and not needed for first pass. but adds more meaning
 
 Single common action.
 
@@ -106,6 +106,11 @@ ACTION X files
 - `Create 5 files in DIR and DIR`
 - `Rename 10 files`
 - `Rename 10 files in DIR`
+
+Regarding finding `DIR` value:
+
+- Check if all file's parent directory is _equal_, then don't need to get the common dir for each.
+- Otherwise fallback to getting the common directory. This maybe useful for `src/abc.txt` and `src/foo/xyz.txt` both being in `src`. But does not add value files are in `src` and `docs` for example and the common value is `root`.
 
 ---
 
@@ -136,4 +141,21 @@ Describe the files but don't use a count initially.
 Note that **semantic** commit messages are easy to add with a command-line flag or variation of the command, but the IDE would need a new extension to handle this. 
 
 The semantic commit messages can be _inferred_ in some cases - using known doc or chore files, but not assuming a feature or fix. Included here for full context but not needed for the first pass. The bigger win is without the prefix for now.
+
+When there are **mixed** actions in the content, rather than leaving the value out, there can be a precedence.
+
+e.g. If there is a `chore` and a `docs` change one commit, using `chore`.
+
+Think of what value you'd be reporting to business or devs as the most important or highest impact and leaving out the others.
+
+First two are hard to infer
+
+1. `feat` 
+1. `fix`
+1. `chore`
+1. `test`
+1. `docs`
+
+Alternatively, count the files - if there are 2 doc changes and one rename, then use the majority as `docs`.
+
 
