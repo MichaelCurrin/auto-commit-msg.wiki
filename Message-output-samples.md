@@ -158,4 +158,4 @@ First two are hard to infer
 
 Alternatively, count the files - if there are 2 doc changes and one rename, then use the majority as `docs`.
 
-
+Also creating or updating files in docs can all be considered docs, regardless of extension. For example images and markdown files.
