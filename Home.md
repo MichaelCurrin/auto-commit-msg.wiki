@@ -1,6 +1,6 @@
-Welcome to the auto-commit-msg wiki!
+Welcome to the `auto-commit-msg` wiki!
 
-Ideas for content here - spec, logic, steps to build out and tools to use.
+I've put my ideas for content here - spec, logic, steps to build out and tools to use. This is not kept up to date though. See the docs directory in the repo itself for info on installing and developing with the project.
 
 I wrote some questions, thoughts and research in this blog post:
 
