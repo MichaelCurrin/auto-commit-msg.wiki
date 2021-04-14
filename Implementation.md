@@ -1,4 +1,4 @@
-## Implementation
+_This page is out of date. This project was done initially with a Bash script for proof of concept, then done as a VS Code extension, then a proof of concept was done to use the code in this project without VS Code through the CLI_
 
 - A Python script which accepts to stdin and writes out to stdout
     - Input and output file can be added later or handled with pipes
