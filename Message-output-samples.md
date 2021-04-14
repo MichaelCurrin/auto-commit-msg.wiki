@@ -6,6 +6,8 @@ See my Project board https://github.com/users/MichaelCurrin/projects/4
 
 ## One file
 
+_This is done._
+
 Ignore the directory. Just use the verb and a filename. This is the priority for getting a working version of this project. If the change is more than one file, then use empty message.
 
 ```
@@ -30,6 +32,8 @@ Adding to the above, which is most of my commits, add a semantic commit around:
 
 ## One file multiple actions
 
+_This is done._
+
 Combinations are limited. You could do unlike combinations like delete and create same filename when you meant to modify or move. These can be covered later by treating all actions as the same rather than rules for each. Be guided by git st
 
 Common cases
@@ -40,13 +44,12 @@ Common cases
 
 ## One file what changed
 
-Advanced form of update
+Advanced form of update.
 
+Eventually the content could be detected e.g. detect if only one character was added or whitespace was changed. Or created empty file. But the value is not that great, there aren't so many useful cases, and the effort is high.
 
-Eventually the content could be detected e.g. detect if only one character was added or whitespace was changed. Or created empty file. But the value is not that great, there aren't so many useful cases and the effort is high.
+Look at what changed:
 
-
-Look at what changed
 ```
 Add X lines to FILENAME
 # OR
@@ -91,9 +94,10 @@ Collapse update and permission
 
 This can be long - leave out combining for now.
 
+
 ## Many files
 
-Note DIR is add-on and not needed for first pass. but adds more meaning
+Note DIR is add-on and not needed for first pass. But adds more meaning.
 
 Single common action.
 
@@ -126,14 +130,17 @@ Update X files in DIR and Y files in DIR
 Mixing multiple actions on one or multiple lines is hard - is it the same files in `Create X files and rename Y files` ? What is overlap in X and Y?
 
 
-### Type or content
+## Type of content
 
-Describe the files but don't use a count initially.
+This works for multiple files - whether few or many.
 
-- `Create .js files` or `file`
-- `Create scripts` (for .py, .js, etc. using known extensions)
+Describe the files. But don't use a count initially.
+
+- `Create .js files`
+- `Create scripts` (for `.py`, `.js`, etc. using known extensions)
 - `Create configs` (for known config files)
 - `Create package file` (this could cover Gemfile, package.json, etc. as a general label instead of naming it)
+- `Update packages` (for package.json + yarn.lock/package-lock.json, or mix of Gemfile and package.json etc.)
 
 
 ## Semantic commits
