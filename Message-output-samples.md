@@ -90,9 +90,10 @@ Collapse update and permission
 
 ### Different action
 
-- `Create foo.txt and update bar.txt and buzz.txt`
+- `Create foo.txt, update bar.txt and update buzz.txt`
+- `Create foo.txt, update bar.txt and delete buzz.txt`
 
-This can be long - leave out combining for now.
+Each path gets a verb. Don't worry about sorting yet, but later this can be sorted on action (create before delete) and then by path.
 
 
 ## Many files
