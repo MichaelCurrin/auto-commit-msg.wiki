@@ -100,35 +100,39 @@ Each path gets a verb. Don't worry about sorting yet, but later this can be sort
 
 Note DIR is add-on and not needed for first pass. But adds more meaning.
 
+### Basic
+
 Single common action.
 
 ```
 ACTION X files
 ```
 
-- `Create 5 files`
-- `Create 5 files in DIR`
-- `Create 5 files in DIR and DIR`
-- `Rename 10 files`
-- `Rename 10 files in DIR`
+- `create 5 files`
+- `create 5 files in DIR`
+- `create 5 files in DIR and DIR`
+- `rename 10 files`
+- `rename 10 files in DIR`
 
 Regarding finding `DIR` value:
 
 - Check if all file's parent directory is _equal_, then don't need to get the common dir for each.
 - Otherwise fallback to getting the common directory. This maybe useful for `src/abc.txt` and `src/foo/xyz.txt` both being in `src`. But does not add value files are in `src` and `docs` for example and the common value is `root`.
 
----
-
-Modified files or mixed updates (create/remove/rename)
+### Multiple directories
 
 ```
-Update X files in DIR # highest common path as long as possible e.g. foo/bar
-Update X files in DIR and Y files in DIR
+update X files in DIR   # highest common path as long as possible e.g. foo/bar
+update X files in DIR and Y files in DIR
 ```
 
----
 
-Mixing multiple actions on one or multiple lines is hard - is it the same files in `Create X files and rename Y files` ? What is overlap in X and Y?
+### Mix updates
+
+```
+create X files and delete Y files
+create X files and rename Y files
+```
 
 
 ## Type of content
