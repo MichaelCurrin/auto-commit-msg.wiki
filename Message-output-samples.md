@@ -3,8 +3,10 @@ Sample output for what the tool will produce when it is finished and working. Al
 
 See my Project board https://github.com/users/MichaelCurrin/projects/4
 
+Also the features doc with a list of issues.
 
-## One file
+
+## One file ✅
 
 _This is done._
 
@@ -30,7 +32,7 @@ Adding to the above, which is most of my commits, add a semantic commit around:
 - chore - configs and package files. Also YAML and JSON in general except when specifying exceptions for this rule as a project. Also rename and delete are chores.
 
 
-## One file multiple actions
+## One file multiple actions ✅
 
 _This is done._
 
@@ -42,7 +44,7 @@ Common cases
 - `Update and move fizz/buzz.txt to buzz.txt`
 
 
-## One file what changed
+## One file what changed 🚧
 
 Advanced form of update.
 
@@ -67,7 +69,7 @@ Change permissions and update FILENAME
 
 ## Few files 
 
-### Same action
+### Same action ✅
 
 See One file spec for other actions.
 
@@ -88,7 +90,7 @@ Mixed modified - mix add, remove lines and modified together
 
 Collapse update and permission
 
-### Different action
+### Different action 🚧
 
 - `Create foo.txt, update bar.txt and update buzz.txt`
 - `Create foo.txt, update bar.txt and delete buzz.txt`
@@ -96,11 +98,11 @@ Collapse update and permission
 Each path gets a verb. Don't worry about sorting yet, but later this can be sorted on action (create before delete) and then by path.
 
 
-## Many files
+## Many files 
 
 Note DIR is add-on and not needed for first pass. But adds more meaning.
 
-### Basic
+### Basic 🚧
 
 Single common action.
 
@@ -119,7 +121,7 @@ Regarding finding `DIR` value:
 - Check if all file's parent directory is _equal_, then don't need to get the common dir for each.
 - Otherwise fallback to getting the common directory. This maybe useful for `src/abc.txt` and `src/foo/xyz.txt` both being in `src`. But does not add value files are in `src` and `docs` for example and the common value is `root`.
 
-### Multiple directories
+### Multiple directories 🚧
 
 ```
 update X files in DIR   # highest common path as long as possible e.g. foo/bar
@@ -127,7 +129,7 @@ update X files in DIR and Y files in DIR
 ```
 
 
-### Mix updates
+### Mix updates 🚧
 
 ```
 create X files and delete Y files
@@ -135,7 +137,7 @@ create X files and rename Y files
 ```
 
 
-## Type of content
+## Type of content 🚧
 
 This works for multiple files - whether few or many.
 
@@ -148,7 +150,7 @@ Describe the files. But don't use a count initially.
 - `Update packages` (for package.json + yarn.lock/package-lock.json, or mix of Gemfile and package.json etc.)
 
 
-## Semantic commits
+## Semantic commits ✅
 
 Note that **semantic** commit messages are easy to add with a command-line flag or variation of the command, but the IDE would need a new extension to handle this. 
 
