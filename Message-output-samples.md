@@ -4,7 +4,7 @@ Sample output for what the tool will produce when it is finished and working. Al
 
 See [Features](https://github.com/MichaelCurrin/auto-commit-msg/blob/master/docs/features.md) doc with a list of issues.
 
-See my Project board, created before this repo existed. https://github.com/users/MichaelCurrin/projects/4
+For my own reference - see the [Project board](https://github.com/users/MichaelCurrin/projects/4), created before this repo existed.
 
 
 ## One file ✅
@@ -101,7 +101,9 @@ Each path gets a verb. Don't worry about sorting yet, but later this can be sort
 
 ## Many files 
 
-Note DIR is add-on and not needed for first pass. But adds more meaning.
+The limit of when this is needed can be configured (e.g. > 4 files or message is too long). Or add two modes (buttons) to choose from as buttons to click on.
+
+I need a new module to handle this. Figure out how to focus on data rather than formatting - delay formatting as it is easier to pass around, work with and test data as a separate fields.
 
 ### Basic 🚧
 
@@ -112,9 +114,16 @@ ACTION X files
 ```
 
 - `create 5 files`
-- `create 5 files in DIR`
-- `create 5 files in DIR and DIR`
 - `rename 10 files`
+- `delete 4 files`
+- `move 2 files`
+- `update 6 files`
+
+### Single directory 🚧
+
+Note DIR is add-on and not needed for first pass. But adds more meaning.
+
+- `create 5 files in DIR`
 - `rename 10 files in DIR`
 
 Regarding finding `DIR` value:
@@ -125,12 +134,12 @@ Regarding finding `DIR` value:
 ### Multiple directories 🚧
 
 ```
-update X files in DIR   # highest common path as long as possible e.g. foo/bar
+update X files in DIR # highest common path as long as possible e.g. foo/bar
+update X files in DIR and DIR #?
 update X files in DIR and Y files in DIR
 ```
 
-
-### Mix updates 🚧
+### Mixed updates 🚧
 
 ```
 create X files and delete Y files
@@ -140,16 +149,35 @@ create X files and rename Y files
 
 ## Type of content 🚧
 
+### Single file 🚧
+
+This is not so useful for a single file as you can see the name, path and extension.
+
+Also there is overlap with Convention Commit - you see a file in a config or CI file as use that a signal.
+
+No need to say script if something is clearly `.py` or whatever.
+
+### Multiple files 🚧
+
 This works for multiple files - whether few or many.
 
-Describe the files. But don't use a count initially.
+Describe the files. Ideas:
 
-- `Create .js files`
+- `Create .js files` (no need to get wordy and say Python or TypeScript, also extension generalizes well)
+- `Create .js and .ts files` maybe
 - `Create scripts` (for `.py`, `.js`, etc. using known extensions)
 - `Create configs` (for known config files)
 - `Create package file` (this could cover Gemfile, package.json, etc. as a general label instead of naming it)
-- `Update packages` (for package.json + yarn.lock/package-lock.json, or mix of Gemfile and package.json etc.)
+- `Update packages` (for package.json + yarn.lock/package-lock.json, or mix of Gemfile and package.json etc. though recently I prefer to list those separately)
 
+This could be extended to have a count. I don't know if this is useful for common enough.
+
+- `Create 5 scripts` 
+- `Create 2 scripts and 3 configs` (if there are two many categories this becomes too long)
+
+What about this - too vague?
+
+- `Create 5 scripts and configs`
 
 ## Semantic commits ✅
 
