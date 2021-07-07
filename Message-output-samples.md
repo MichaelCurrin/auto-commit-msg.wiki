@@ -1,9 +1,10 @@
 Sample output for what the tool will produce when it is finished and working. All of these cases should be covered in **unit tests** eventually. The order here is for incremental development such that the easy ones can be done first and the tool has some use before other cases are handled.
 
 
-See my Project board https://github.com/users/MichaelCurrin/projects/4
 
-Also the features doc with a list of issues.
+See [Features](https://github.com/MichaelCurrin/auto-commit-msg/blob/master/docs/features.md) doc with a list of issues.
+
+See my Project board, created before this repo existed. https://github.com/users/MichaelCurrin/projects/4
 
 
 ## One file ✅
