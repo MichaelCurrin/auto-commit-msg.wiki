@@ -1,13 +1,13 @@
 Welcome to the `auto-commit-msg` wiki!
 
 
+You probably don't need to use this Wiki. It is for some planning and coming with ideas mostly for myself and doesn't get cleaned so much. Rather rely on the docs.
+
 ## Docs
 
-If you are looking for the docs, please go here instead:
+If you are looking for the docs, please go here. That wcovers info on installing and developing with the project.
 
 - [Documentation](https://github.com/MichaelCurrin/auto-commit-msg/tree/master/docs#readme).
-
-That covers info on installing and developing with the project.
 
 
 ## Wiki
