@@ -105,7 +105,7 @@ The limit of when this is needed can be configured (e.g. > 4 files or message is
 
 I need a new module to handle this. Figure out how to focus on data rather than formatting - delay formatting as it is easier to pass around, work with and test data as a separate fields.
 
-### Basic 🚧
+### Basic ✅
 
 Single common action.
 
@@ -139,7 +139,7 @@ update X files in DIR and DIR #?
 update X files in DIR and Y files in DIR
 ```
 
-### Mixed updates 🚧
+### Mixed updates ✅
 
 ```
 create X files and delete Y files
