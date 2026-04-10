@@ -1,4 +1,4 @@
-Welcome to the `auto-commit-msg` wiki!
+Welcome to the `auto-commit-msg` wiki for development!
 
 
 You probably don't need to use this Wiki. It is for some planning and coming with ideas mostly for myself and doesn't get cleaned so much. Rather rely on the docs.
